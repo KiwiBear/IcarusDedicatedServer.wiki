@@ -17,8 +17,10 @@
 6. Modify the server config file as required. Values such as the admin password and join password are not set by default, but are recommended. NOTE: As of current the settings file gets generated on first prospect/lobby, we are working on including this file as part of the install, as a workaround a copy of the config file is available [here](https://github.com/KiwiBear/IcarusDedicatedServer/blob/main/ServerSettings.ini). This will need to be placed in [ServerInstallDirectory]\Icarus\Saved\Config\WindowsServer\ (NOTE: If you are using a command line parameter to change Saved directory location, you'll need to place it in the relative path instead, i.e. [YourSavedFolder]\Config\WindowsServer)
 <br><br>
 7. Run the shortcut to launch the server.
+
 <br><br>
 ## Installing via SteamCMD
+
 Installing via SteamCMD allows installing Icarus Dedicated Server without needing an Icarus license.
 <br><br>
 To install this:
