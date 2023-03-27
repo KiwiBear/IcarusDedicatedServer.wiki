@@ -7,7 +7,7 @@
 <br><br>
 4. Add -Log to the shortcut. This causes the server to open a log window while running. Without this there will not be anything visible on screen while the server is running.
 
-<br>
+<br><br>
 
 ![198927113-c090b08f-85bb-4fcc-954e-ceaabbf7fc50](https://user-images.githubusercontent.com/11543355/227803887-e5f2ec23-be38-4e4d-9c0d-bc6d3f567cdc.png)
 
