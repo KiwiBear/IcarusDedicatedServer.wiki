@@ -1,4 +1,4 @@
-<br><br>
+<br>
 1. Download and install Icarus Dedicated Server by using [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD) (See section below for guide) (server app id is 2089300)
 <br><br>
 2. Set up port forwarding for the game port and query port. The default ports are 17777 and 27015 respectively, but can be changed in either the engine config or using the command line parameters -PORT= and -QueryPort=
